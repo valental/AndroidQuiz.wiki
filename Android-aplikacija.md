@@ -28,7 +28,7 @@ Polja za:
  * potvrda sifre.
 
 Dodatno:
- * "Registriraj se"/"Register" kojim se podatci šalju serveru i treba se pojavit poruka da se preko maila mora prijavit registracija.
+ * "Registriraj se"/"Register" kojim se podatci šalju serveru i treba se pojavit poruka da se preko maila mora potvrdit registracija.
  * Gumb koji nam omogućuje da pređemo na aktivnost za login bez registracije.
 
 ***
