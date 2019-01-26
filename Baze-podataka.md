@@ -1,5 +1,5 @@
 ### Server
-* **users (id**(int, self incremented)**, ime**(string)**, prezime**(string)**, username**(string)**, email**(string)**, password**(string)**, isregistered**(bool)**, score**(int)**)**
+* **users (id**(int, self incremented)**, first_name**(string)**, last_name**(string)**, username**(string)**, email**(string)**, password_digest**(string)**, has_registered**(bool)**, score**(int)**)**
 
 ### Lokalno
 * **pitanja (id**(int, self incremented)**, kategorija**(enum)**, tezina**(int)**, tocanOdg**(enum ili int)**)**
