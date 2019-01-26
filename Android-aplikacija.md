@@ -23,6 +23,7 @@
 Polja za: 
  * ime, 
  * prezime, 
+ * korisnicko ime, 
  * email, 
  * sifru,
  * potvrda sifre.
@@ -35,8 +36,8 @@ Dodatno:
 
 ### Prijava
 Polja za:
- * ime,
- * prezime.
+ * email,
+ * sifru.
 
 Login gumb.
 
